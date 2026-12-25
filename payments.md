@@ -63,6 +63,6 @@ A declined card is not a failure. The bank of that card said no.
 ## Not there yet
 
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
-- The alarm for slow calls. It is written, and nobody has seen it ring. The one for a message that waits [has rung](https://github.com/pavedroads/payments/issues/8): `recorder` stood still for eight minutes, 411 messages waited, and all of them were in the book half a minute after it came back.
+- The alarm for slow calls. It is written, and nobody has seen it ring. The one for a message that waits has rung.
 
 The app went live on 25 December 2026 with v1.0.0. Nobody can go back before the second version is out. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
