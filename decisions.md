@@ -28,7 +28,7 @@ What we chose, since when, and why. We don't rewrite a decision. A new one goes 
 
 ## Refunds for 120 days, not 90
 
-**Since 24 December 2026.** Customers get it with v1.1.0 of refunds. Until then the app says no after 90 days. It is one setting, the same for every business.
+**Since 24 December 2026.** Customers have it since 25 December, with v1.1.0 of refunds. It is one setting, the same for every business.
 
 **Why:** with most cards a customer can complain to their own bank for about 120 days. As long as they can do that, the café can settle it here.
 
