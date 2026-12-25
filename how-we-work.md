@@ -35,4 +35,4 @@ We do the same for Settlement and for Merchants. In Merchants one person works a
 
 ## Not there yet
 
-Our apps, the page for a yes, and a release that moves the calls bit by bit. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
+A real person behind a yes. On 25 December 2026, when our apps went live, programs said it for us, in rehearsals. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)

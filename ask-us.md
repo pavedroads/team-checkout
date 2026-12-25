@@ -2,7 +2,7 @@
 
 **Customers can't pay now?** Don't write to us first. Open [payments](payments.md). Whoever is on call can go back a version alone, at any hour.
 
-**Anything else?** [Open an issue](https://github.com/pavedroads/team-checkout/issues/new/choose). We read new ones every working morning.
+**Anything else?** [Open an issue](https://github.com/pavedroads/team-checkout/issues/new/choose). It becomes a card on [our board](https://github.com/orgs/pavedroads/projects/8) within the hour, and we read new ones every working morning.
 
 ## So that we can answer at once
 
@@ -26,8 +26,4 @@ We don't know either. The bank of the card says yes or no, and gives us no reaso
 
 ## You don't work here?
 
-Ask in the same place. A person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
-
-## Not there yet
-
-Your issue does not become a card on [our board](https://github.com/orgs/pavedroads/projects/8) by itself. Until it does, everything stands in the issue.
+Ask in the same place. We put your card onto the board by hand, and a person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).

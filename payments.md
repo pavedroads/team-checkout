@@ -60,4 +60,7 @@ A declined card is not a failure. The bank of that card said no.
 
 ## Not there yet
 
-This page is from 25 December 2026. On that day the app, the alarms and the command `pave` were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
+- A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
+- The alarms for slow calls and for a message that waits. They are written, and nobody has seen one ring.
+
+The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
