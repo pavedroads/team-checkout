@@ -20,7 +20,7 @@ Gives a customer their money back: all of it or a part, once and never twice.
 
 4. **One refund fails again and again?** After five tries its message is put aside, and the others go on. We find it in the morning. Go back to bed.
 
-5. **None of these?** Open [the runbook](https://github.com/pavedroads/refunds/blob/main/docs/when-it-fails.md), beside the code.
+5. **None of these?** Open [the runbook](https://github.com/pavedroads/app-api-refunds/blob/main/docs/when-it-fails.md), beside the code.
 
 **Never send money back by hand at the card processor.** The ledger would not know, and the customer could get it twice.
 
@@ -54,7 +54,7 @@ A no is not a failure. More than is left of the payment, or a payment that is to
 - A payment can be given back for 120 days. [Why not 90](decisions.md#refunds-for-120-days-not-90)
 - What is left of a payment, refunds counts itself. payments does not know it.
 - A small program of ours plays the card processor. To see a refund fail, ask for an amount that ends in 13 pence.
-- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/refunds/blob/main/app.yaml).
+- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/app-api-refunds/blob/main/app.yaml).
 
 ## Who to ask
 
