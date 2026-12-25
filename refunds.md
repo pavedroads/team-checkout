@@ -51,6 +51,7 @@ A no is not a failure. More than is left of the payment, or a payment that is to
 
 ## Good to know
 
+- A payment can be given back for 120 days. [Why not 90](decisions.md#refunds-for-120-days-not-90)
 - What is left of a payment, refunds counts itself. payments does not know it.
 - A small program of ours plays the card processor. To see a refund fail, ask for an amount that ends in 13 pence.
 - Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/refunds/blob/main/app.yaml).
@@ -63,6 +64,5 @@ A no is not a failure. More than is left of the payment, or a payment that is to
 
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
 - The alarms for slow calls and for a message that waits. They are written, and nobody has seen one ring.
-- Refunds for 120 days. Until v1.1.0 of refunds is live, the app says no after 90 days. [Why we change it](decisions.md#refunds-for-120-days-not-90)
 
 The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
