@@ -18,7 +18,7 @@ Takes a customer's card payment, and knows what became of it.
 
 4. **Customers can pay, but `recorder` waits?** Only our books are late, and no money is lost. Look at [ledger](https://github.com/pavedroads/team-settlement/blob/main/ledger.md). The ledger has to be back before 02:30, when the payout file leaves.
 
-5. **None of these?** Open [the runbook](https://github.com/pavedroads/app-api-payments/blob/main/docs/when-it-fails.md), beside the code.
+5. **None of these?** Open [the runbook](https://github.com/pavedroads/product-api-payments/blob/main/docs/when-it-fails.md), beside the code.
 
 A declined card is not a failure. The bank of that card said no.
 
@@ -54,7 +54,7 @@ A declined card is not a failure. The bank of that card said no.
 - Money is a whole number of pence: 1250 is £12.50. One payment is between 1 penny and £10,000.
 - A small program of ours plays the card processor, and merchant-app shows its card page. No real card works here, and a number that looks like one is refused.
 - To try it, use a token that begins with `tok_ok_`, `tok_declined_` or `tok_slow_`.
-- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/app-api-payments/blob/main/app.yaml).
+- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/product-api-payments/blob/main/app.yaml).
 
 ## Who to ask
 
