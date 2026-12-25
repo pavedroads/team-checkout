@@ -61,5 +61,5 @@ A no is not a failure. More than is left of the payment, or a payment that is to
 
 ## Not there yet
 
-- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/) says how far they are.
+- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
 - Refunds for 120 days. Until v1.1.0 of refunds is live, the app says no after 90 days. [Why we change it](decisions.md#refunds-for-120-days-not-90)
