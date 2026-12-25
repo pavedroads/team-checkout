@@ -10,6 +10,8 @@ Takes a customer's card payment, and knows what became of it.
     pave release rollback payments --reason "calls fail"
     ```
 
+    Pave says that there is no earlier version? That is so as long as only v1.0.0 was live. Then stop what does harm: `pave app pause payments`.
+
 2. **The card processor is down?** Then refunds has trouble too, and one alarm names them all. We can mend nothing here. Watch until it is back.
 
 3. **The card page does not open?** Then it is [merchant-app](https://github.com/pavedroads/team-merchants/blob/main/merchant-app.md), not this app.
@@ -61,6 +63,6 @@ A declined card is not a failure. The bank of that card said no.
 ## Not there yet
 
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
-- The alarms for slow calls and for a message that waits. They are written, and nobody has seen one ring.
+- The alarm for slow calls. It is written, and nobody has seen it ring. The one for a message that waits [has rung](https://github.com/pavedroads/payments/issues/8): `recorder` stood still for eight minutes, 411 messages waited, and all of them were in the book half a minute after it came back.
 
-The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
+The app went live on 25 December 2026 with v1.0.0. Nobody can go back before the second version is out. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
