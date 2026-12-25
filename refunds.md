@@ -1,0 +1,65 @@
+# refunds
+
+Gives a customer their money back: all of it or a part, once and never twice.
+
+## It fails. What now?
+
+1. **A new version in the last days?** `pave app status refunds` says so. Then go back first. You need no approval:
+
+    ```sh
+    pave release rollback refunds --reason "refunds wait"
+    ```
+
+2. **Refunds are slow?** Their state says where they wait:
+
+    - `asked`: our worker `sender` has not done it yet. Look into `pave app logs refunds --component sender`. `waits for an answer` means that somebody else is silent: [payments](payments.md), [ledger](https://github.com/pavedroads/team-settlement/blob/main/ledger.md) or the card processor. It does not say who, so look at all three.
+    - `sent`: the card processor has it, and has not answered. We can only wait.
+    - `failed`: the money did not go back. The books are right again already. A sentence beside it says why.
+
+3. **Nobody can ask for a refund?** Look at [payments](payments.md) too. `api` asks it first.
+
+4. **One refund fails again and again?** After five tries its message is put aside, and the others go on. We find it in the morning. Go back to bed.
+
+5. **None of these?** Open [the runbook](https://github.com/pavedroads/refunds/blob/main/docs/when-it-fails.md), beside the code.
+
+**Never send money back by hand at the card processor.** The ledger would not know, and the customer could get it twice.
+
+## What people notice
+
+| What is wrong | The customer | The business |
+|---|---|---|
+| `api` | nothing yet | can't ask for a refund. It can try again later |
+| `sender`, or the card processor | their money comes later | sees `asked` or `sent` for longer |
+
+A no is not a failure. More than is left of the payment, or a payment that is too old: the business reads why.
+
+## Who calls it, and whom it calls
+
+| Who | Way | What for |
+|---|---|---|
+| merchant-app | in, may `ask` and `read` | a business gives money back |
+| card processor | in, may `reply` | says what became of a refund. Signed |
+| payments | out | is this payment there, was it taken, and which charge is it? |
+| card processor | out, from `sender` only | sends the money back |
+| ledger | out, from `sender` only | writes the refund into the books |
+
+## How a refund goes
+
+1. A business asks in merchant-app. `api` looks at the payment, its day and the amount, and says `asked`.
+2. `sender` asks payments for the charge and the card processor for the money. Then it writes the refund into the ledger, and says `sent`. It has five minutes for this.
+3. The card processor calls us back, and the refund is `done`. Or it is `failed`, and a second entry in the ledger puts the books right.
+
+## Good to know
+
+- What is left of a payment, refunds counts itself. payments does not know it.
+- A small program of ours plays the card processor. To see a refund fail, ask for an amount that ends in 13 pence.
+- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/refunds/blob/main/app.yaml).
+
+## Who to ask
+
+[Ask us](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/org/blob/main/rota.yaml).
+
+## Not there yet
+
+- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/) says how far they are.
+- Refunds for 120 days. Until v1.1.0 of refunds is live, the app says no after 90 days. [Why we change it](decisions.md#refunds-for-120-days-not-90)
