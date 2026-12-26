@@ -4,6 +4,10 @@ A customer holds up a card, and a queue waits behind them. We take that payment.
 
 The people, the companies and the incidents on these pages are invented.
 
+![The team Checkout has two apps. In payments, api asks the card processor for the money, and recorder writes the payment into the ledger a moment later, so no customer waits for the books. In refunds, api checks the payment, sender asks to pay it back, and the card processor says how it ended.](docs/drawings/our-two-apps.png)
+
+*Its source is [our-two-apps.drawio](docs/drawings/our-two-apps.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 | You are here because | Go to |
 |---|---|
 | customers can't pay, or a payment looks wrong | [payments](payments.md) |

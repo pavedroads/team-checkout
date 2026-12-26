@@ -20,6 +20,7 @@
 - Keep a change small. If reading it takes longer than a cup of coffee, it is two changes.
 - Whoever says yes to a release stays until all calls have moved.
 - Somebody new gets a small card that customers will notice, and a guide who is not our lead.
+- Whoever gives an app of ours a new component, or a new neighbour, changes [the drawing on our front page](README.md) on the same day.
 
 ## What we say no to
 
