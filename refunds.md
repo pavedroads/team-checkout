@@ -58,11 +58,11 @@ A no is not a failure. More than is left of the payment, or a payment that is to
 
 ## Who to ask
 
-[Ask us](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/org/blob/main/rota.yaml).
+[Ask us](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml).
 
 ## Not there yet
 
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
 - The alarms for slow calls and for a message that waits. They are written, and neither has rung for this app. The second one has rung for payments.
 
-The app went live on 25 December 2026. Since then one version has gone back by itself and one by hand, in a rehearsal. The handbook tells it: [How a new version takes over](https://pavedroads.github.io/handbook/understand/how-a-version-takes-over/) and [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/).
+The app went live on 25 December 2026. Since then one version has gone back by itself and one by hand, in a rehearsal. The handbook tells it: [How a new version takes over](https://pavedroads.github.io/company-handbook/understand/how-a-version-takes-over/) and [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/).

@@ -14,4 +14,4 @@
 | **fee** | our part of a payment |
 | **put aside** | a message failed five times, and now waits for a person. It is not lost, and the others go on |
 
-Entry, payout and the bank's figure are [words of Settlement](https://github.com/pavedroads/team-settlement/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/handbook/look-up/words/).
+Entry, payout and the bank's figure are [words of Settlement](https://github.com/pavedroads/team-settlement/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/company-handbook/look-up/words/).
