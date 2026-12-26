@@ -16,7 +16,7 @@
 Not through us. The money goes back to the card that it came from. [Why it does](decisions.md#money-goes-back-to-the-card-it-came-from)
 
 **Can my app read payments or refunds?**
-Yes, if you say what for. We open the door with the word `read`, and then you add your line. [The steps](https://pavedroads.github.io/handbook/do/call-another-app/)
+Yes, if you say what for. We open the door with the word `read`, and then you add your line. [The steps](https://pavedroads.github.io/company-handbook/do/call-another-app/)
 
 **Can one business have more days for a refund than the others?**
 No. It is one number for everybody. [Which one, and why](decisions.md#refunds-for-120-days-not-90)
