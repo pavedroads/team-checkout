@@ -36,4 +36,4 @@ We do the same for Settlement and for Merchants. In Merchants one person works a
 
 ## Not there yet
 
-A real person behind a yes. On 25 December 2026, when our apps went live, programs said it for us, in rehearsals. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/)
+A real person behind a yes to a new version of our apps. On 25 December 2026, when our apps went live, programs said it for us, in rehearsals. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/)
